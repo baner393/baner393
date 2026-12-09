@@ -1,5 +1,8 @@
 # 🤖 baner
 
+简体中文 · [English](README.en.md)
+
+
 > AI Agent 开发者 · Full-Stack Engineer 
 
 ---
